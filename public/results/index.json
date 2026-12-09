@@ -4,6 +4,13 @@
   "latest": "2026-01",
   "periods": [
     {
+      "id": "2026-11",
+      "label": "11/2026",
+      "kind": "monthly",
+      "image_count": 6,
+      "scale_m": 10.0
+    },
+    {
       "id": "2026-10",
       "label": "10/2026",
       "kind": "monthly",
@@ -192,10 +199,10 @@
   "total_area_ha": 3.26,
   "scale_m": 10.0,
   "source": "Copernicus Sentinel-2 SR Harmonized",
-  "updated_at": "2026-11-09T13:32:32Z",
+  "updated_at": "2026-12-09T18:38:17Z",
   "coverage": {
-    "count": 10,
-    "first": "2026-10",
+    "count": 11,
+    "first": "2026-11",
     "last": "2026-01"
   },
   "note": "Месечни Sentinel-2 мониторинг пољопривредних парцела ПИО „Рајац\" на 10 m. Теренска провера + сателитски подаци."
